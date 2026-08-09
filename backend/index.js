@@ -45,6 +45,13 @@ app.use("/userregister", UserRegisterRouter);
 
 app.use("/contact", ContactSaveRouter);
 
+app.get("/", (req, res) => {
+    res.json({
+        success: true,
+        message: "Lakshmi Narayan And Company Backend is Running"
+    });
+});
+
 app.listen(PORT, ()=>{
     console.log("app run on: "+PORT)
 })
