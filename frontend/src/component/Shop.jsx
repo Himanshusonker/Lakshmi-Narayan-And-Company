@@ -11,7 +11,7 @@ const Shop=()=>{
     const dispatch=useDispatch();
 
     const loadTotalProduct=()=>{
-        let url="http://localhost:8000/product/totalproduct";
+        let url="https://www.lakshminarayanandco.com/product/totalproduct";
         axios.get(url).then((res)=>{
             setTotalProduct(res.data.message);
             // console.log(res.data.message);

@@ -30,7 +30,7 @@ const Register=()=>{
 
 
     const handleSubmit=()=>{
-        let url="http://localhost:8000/userregister/userregisterdatasave";        
+        let url="https://www.lakshminarayanandco.com/userregister/userregisterdatasave";        
         axios.post(url, { username:username, image:image, email:email, password:password, repassword:repassword }).then((res)=>{
             alert(res.data.msg);
             navigate("/login");

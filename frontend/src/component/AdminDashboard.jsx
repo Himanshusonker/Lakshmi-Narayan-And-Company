@@ -28,14 +28,14 @@ const AdminDashboard=()=>{
         let input2={...input, "imgpath":imgpath};
         console.log(input2);
         
-        const res1= await axios.post('http://localhost:8000/product/productdatasave', input2);
+        const res1= await axios.post('https://www.lakshminarayanandco.com/product/productdatasave', input2);
     
         if(res1)
         {
             alert("Data Successfully Uploaded");
         }
 
-        let url="http://localhost:8000/product/productdatasave";
+        let url="https://www.lakshminarayanandco.com/product/productdatasave";
         axios.post(url, {  pname, pbrand, description, price  }).then((res)=>{
             alert(res.data.message);
             // console.log(input);

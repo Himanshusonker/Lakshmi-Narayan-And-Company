@@ -30,7 +30,7 @@ const Banner=()=>{
     const [mydata, setMydata]=useState([]);
 
     const loadData=()=>{    
-      let url="http://localhost:8000/image/sliderimagedisplay"
+      let url="https://www.lakshminarayanandco.com/image/sliderimagedisplay"
       axios.get(url).then((res)=>{
         setMydata(res.data.message)
         console.log(res.data.message);

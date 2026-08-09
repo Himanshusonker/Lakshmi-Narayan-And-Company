@@ -17,7 +17,7 @@ const DeliverTo=()=>{
     
 
     const handleSubmit=()=>{
-        let url="http://localhost:8000/userdetail/deliverydatasave"
+        let url="https://www.lakshminarayanandco.com/userdetail/deliverydatasave"
         axios.post(url, input).then((res)=>{
             alert(res.data.msg);
             navigate("/buynow")

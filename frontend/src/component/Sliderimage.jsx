@@ -22,7 +22,7 @@ const Sliderimage=()=>{
         let input2={...input, "imgpath":imgpath};
         console.log(input2);
 
-        const res1= await axios.post('http://localhost:8000/image/sliderimagesave', input2);
+        const res1= await axios.post('https://www.lakshminarayanandco.com/image/sliderimagesave', input2);
     
         if(res1)
         {

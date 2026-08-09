@@ -17,7 +17,7 @@ const FeaturedProductsSlider=()=>{
     const [featureProductDis4, setFeatureProductDis4]= useState([]);
     
     const loadFeatureProduct=()=>{
-        let url="http://localhost:8000/product/featureproduct";
+        let url="https://www.lakshminarayanandco.com/product/featureproduct";
         axios.get(url).then((res)=>{
             setFeatureProductDis(res.data.message);
             console.log(res.data.message);
@@ -25,7 +25,7 @@ const FeaturedProductsSlider=()=>{
     }
 
     const loadFeatureProduct2=()=>{
-        let url="http://localhost:8000/product/featureproduct2";
+        let url="https://www.lakshminarayanandco.com/product/featureproduct2";
         axios.get(url).then((res)=>{
             setFeatureProductDis2(res.data.message);
             console.log(res.data.message);
@@ -34,7 +34,7 @@ const FeaturedProductsSlider=()=>{
 
 
     const loadFeatureProduct3=()=>{
-        let url="http://localhost:8000/product/featureproduct3";
+        let url="https://www.lakshminarayanandco.com/product/featureproduct3";
         axios.get(url).then((res)=>{
             setFeatureProductDis3(res.data.message);
             console.log(res.data.message);
@@ -43,7 +43,7 @@ const FeaturedProductsSlider=()=>{
 
 
     const loadFeatureProduct4=()=>{
-        let url="http://localhost:8000/product/featureproduct4";
+        let url="https://www.lakshminarayanandco.com/product/featureproduct4";
         axios.get(url).then((res)=>{
             setFeatureProductDis4(res.data.message);
             console.log(res.data.message);

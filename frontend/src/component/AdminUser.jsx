@@ -23,7 +23,7 @@ const AdminUser=()=>{
 
 	const handleSubmit=(e)=>{
 		e.preventDefault();
-		let url="http://localhost:8000/admin/adminuserlogin";
+		let url="https://www.lakshminarayanandco.com/admin/adminuserlogin";
 		axios.post(url, {email:email, password:password}).then((result)=>{
 
 			if(result.data === "Success")

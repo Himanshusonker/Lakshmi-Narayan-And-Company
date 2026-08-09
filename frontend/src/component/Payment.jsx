@@ -17,7 +17,7 @@ const Payment=()=>{
     let productDetails=""
     
     const loadData=()=>{
-        let url="http://localhost:8000/userdetail/deliverydatadisplay";
+        let url="https://www.lakshminarayanandco.com/userdetail/deliverydatadisplay";
         axios.get(url).then((res)=>{
             setDeliverdata(res.data.address);
             // console.log(res.data);
@@ -94,7 +94,7 @@ const Payment=()=>{
             order_id: data.id,
             handler: async (response) => {
                 try {
-                    const verifyURL ="https://localhost:8000/api/payment/verify";
+                    const verifyURL ="https://www.lakshminarayanandco.com/api/payment/verify";
                     const {data}= await axios.post(verifyURL, response);
                     // console.log(verifyURL);
                 } catch (error) {
@@ -112,7 +112,7 @@ const Payment=()=>{
     const handlePay =async (req, res) =>{
          
         try {
-            const orderURL="http://localhost:8000/api/payment/orders";
+            const orderURL="https://www.lakshminarayanandco.com/api/payment/orders";
             const {data}= await axios.post(orderURL,{amount: myproduct.price, productitems:myproduct.name})
                 initPay(data.data)
             

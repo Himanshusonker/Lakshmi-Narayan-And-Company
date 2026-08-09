@@ -11,7 +11,7 @@ const Men=()=>{
     const dispatch=useDispatch();
 
     const loadTotalProduct=()=>{
-        let url="http://localhost:8000/product/mensproduct";
+        let url="https://www.lakshminarayanandco.com/product/mensproduct";
         axios.get(url).then((res)=>{
             setTotalProduct(res.data.message);
             // console.log(res.data.message);

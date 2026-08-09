@@ -17,7 +17,7 @@ const handleInput=(e)=>{
 }
 
 const handleSubmit=()=>{
-    let url="http://localhost:8000/contact/contactdatasave";
+    let url="https://www.lakshminarayanandco.com/contact/contactdatasave";
     axios.post(url, input).then((res)=>{
         alert("Data Save Successfully");
         navigate("/home");

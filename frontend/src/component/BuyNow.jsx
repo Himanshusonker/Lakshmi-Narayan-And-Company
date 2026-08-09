@@ -12,7 +12,7 @@ const BuyNow=()=>{
 
 
     const loadData=()=>{
-        let url="http://localhost:8000/userdetail/deliverydatadisplay";
+        let url="https://www.lakshminarayanandco.com/userdetail/deliverydatadisplay";
         axios.get(url).then((res)=>{
             setDeliverdata(res.data.address);
             // console.log(res.data);

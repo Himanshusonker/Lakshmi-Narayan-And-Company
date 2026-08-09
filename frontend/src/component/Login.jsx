@@ -20,7 +20,7 @@ const Login=()=>{
     }
 
     const handleSubmit=()=>{
-        let url="http://localhost:8000/userlogin/userlogincheck";
+        let url="https://www.lakshminarayanandco.com/userlogin/userlogincheck";
         axios.post(url, input).then((res)=>{
             
             if(res.data.email==undefined || res.data.username==undefined)
@@ -46,7 +46,7 @@ const Login=()=>{
 
 
     const loadData=()=>{
-        let url="http://localhost:8000/userregister/userregisterdatadisplay";
+        let url="https://www.lakshminarayanandco.com/userregister/userregisterdatadisplay";
         axios.get(url).then((res)=>{
             console.log(res.data.address);
             // console.log(res.data)

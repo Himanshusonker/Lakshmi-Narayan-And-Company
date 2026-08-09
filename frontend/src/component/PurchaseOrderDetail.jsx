@@ -6,14 +6,14 @@ const PurchaseOrderDetail=()=>{
     const[mydata, setMydata]=useState([]);
 
     const loadData=()=>{
-        let url="http://localhost:8000/api/payment/delivereddatadisplay";
+        let url="https://www.lakshminarayanandco.com/api/payment/delivereddatadisplay";
         axios.get(url).then((res)=>{
             console.log(res.data);
         })
     }
 
     const loadDatanew=()=>{
-        let url="http://localhost:8000/api/payment/orders";
+        let url="https://www.lakshminarayanandco.com/api/payment/orders";
         axios.get(url).then((res)=>{
             console.log(res.data.message);
         })
