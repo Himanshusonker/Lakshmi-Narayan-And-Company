@@ -30,64 +30,36 @@ const Product=()=>{
                                     <div className="ProductImagesDisplay">
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN1.jpg" />
+                                                    {/* <img src="src/images/LN1.jpg" /> */}
+                                                    <img src={LN1} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN2.jpg" />
+                                                    {/* <img src="src/images/LN2.jpg" /> */}
+                                                    <img src={LN2} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN3.jpg" />
+                                                    {/* <img src="src/images/LN3.jpg" /> */}
+                                                    <img src={LN3} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN4.jpg" />
+                                                    {/* <img src="src/images/LN4.jpg" /> */}
+                                                    <img src={LN4} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN5.jpg" />
-                                                </div>
-                                            </div>
-                                    </div>
-                
-                
-                                    <div className="ProductImagesDisplay">
-                                            <div className="img1">
-                                                <div> 
-                                                    <img src="src/images/LN6.jpg" />
-                                                </div>
-                                            </div>
-                
-                                            <div className="img1">
-                                                <div> 
-                                                    <img src="src/images/LN7.jpg" />
-                                                </div>
-                                            </div>
-                
-                                            <div className="img1">
-                                                <div> 
-                                                    <img src="src/images/LN8.jpg" />
-                                                </div>
-                                            </div>
-                
-                                            <div className="img1">
-                                                <div> 
-                                                    <img src="src/images/LN9.jpg" />
-                                                </div>
-                                            </div>
-                
-                                            <div className="img1">
-                                                <div> 
-                                                    <img src="src/images/LN10.jpg" />
+                                                    {/* <img src="src/images/LN5.jpg" /> */}
+                                                    <img src={LN5} alt="Product" />
                                                 </div>
                                             </div>
                                     </div>
@@ -96,31 +68,74 @@ const Product=()=>{
                                     <div className="ProductImagesDisplay">
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN11.jpg" />
+                                                    {/* <img src="src/images/LN6.jpg" /> */}
+                                                    <img src={LN6} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN12.jpg" />
+                                                    {/* <img src="src/images/LN7.jpg" /> */}
+                                                    <img src={LN7} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN13.jpg" />
+                                                    {/* <img src="src/images/LN8.jpg" /> */}
+                                                    <img src={LN8} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN14.jpg" />
+                                                    {/* <img src="src/images/LN9.jpg" /> */}
+                                                    <img src={LN9} alt="Product" />
                                                 </div>
                                             </div>
                 
                                             <div className="img1">
                                                 <div> 
-                                                    <img src="src/images/LN15.jpg" />
+                                                    {/* <img src="src/images/LN10.jpg" /> */}
+                                                    <img src={LN10} alt="Product" />
+                                                </div>
+                                            </div>
+                                    </div>
+                
+                
+                                    <div className="ProductImagesDisplay">
+                                            <div className="img1">
+                                                <div> 
+                                                    {/* <img src="src/images/LN11.jpg" /> */}
+                                                    <img src={LN11} alt="Product" />
+                                                </div>
+                                            </div>
+                
+                                            <div className="img1">
+                                                <div> 
+                                                    {/* <img src="src/images/LN12.jpg" /> */}
+                                                    <img src={LN12} alt="Product" />
+                                                </div>
+                                            </div>
+                
+                                            <div className="img1">
+                                                <div> 
+                                                    {/* <img src="src/images/LN13.jpg" /> */}
+                                                    <img src={LN13} alt="Product" />
+                                                </div>
+                                            </div>
+                
+                                            <div className="img1">
+                                                <div> 
+                                                    {/* <img src="src/images/LN14.jpg" /> */}
+                                                    <img src={LN14} alt="Product" />
+                                                </div>
+                                            </div>
+                
+                                            <div className="img1">
+                                                <div> 
+                                                    {/* <img src="src/images/LN15.jpg" /> */}
+                                                    <img src={LN15} alt="Product" />
                                                 </div>
                                             </div>
                                     </div>
@@ -130,7 +145,8 @@ const Product=()=>{
                                         <div className="ProductImagesDisplay2">
                                                 <div className="img2">
                                                     <Link to="contact"> 
-                                                        <img src="src/images/LN16.jpg" />
+                                                        {/* <img src="src/images/LN16.jpg" /> */}
+                                                        <img src={LN16} alt="Product" />
                                                     </Link>
                                                 </div>
                                             
