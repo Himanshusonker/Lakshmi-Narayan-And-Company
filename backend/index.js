@@ -25,7 +25,8 @@ const bodyparser=require('body-parser')
 app.use(bodyparser.urlencoded({extended:true}));
 app.use(bodyparser.json());
 app.use(cors());
-mongoose.connect(process.env.DATABASE_URL+process.env.DATABASE_NAME)
+mongoose.connect(process.env.DATABASE_URL+process.env.DATABASE_NAME).then(() => console.log("MongoDB Connected"))
+.catch((error) => console.log(error));
 const PORT=process.env.PORT       ||       7070
 
 app.use("/admin", Router);
