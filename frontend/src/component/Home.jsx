@@ -35,7 +35,7 @@ import LN13 from "../images/LN13.jpg";
 import LN14 from "../images/LN14.jpg";
 import LN15 from "../images/LN15.jpg";
 import LN16 from "../images/LN16.jpg";
-import Bagasse from "../images/Bagasse.jpg";
+import BagasseProduct from "../images/BagasseProduct.jpg";
 import AboutPart2Image1 from "../images/AboutPart2Image1.jpg";
 import AboutPart2Image2 from "../images/AboutPart2Image2.webp";
 import AboutPart2Image3 from "../images/AboutPart2Image3.webp";
@@ -586,7 +586,7 @@ const Home=()=>{
                             </div>
                         </div>
                         <div className="AboutImg1"> 
-                            <img src={Bagasse} alt="Bagasse Product" /> 
+                            <img src={BagasseProduct} alt="Bagasse Product" /> 
                         </div>
                     </div>
                     
