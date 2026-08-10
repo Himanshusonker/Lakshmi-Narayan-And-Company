@@ -19,6 +19,22 @@ import Footer from "./Footer";
 import axios from "axios";
 import { IoIosStar } from "react-icons/io";
 import { IoStarHalf } from "react-icons/io5";
+import LN1 from "../images/LN1.jpg";
+import LN2 from "../images/LN2.jpg";
+import LN3 from "../images/LN3.jpg";
+import LN4 from "../images/LN4.jpg";
+import LN5 from "../images/LN5.jpg";
+import LN6 from "../images/LN6.jpg";
+import LN7 from "../images/LN7.jpg";
+import LN8 from "../images/LN8.jpg";
+import LN9 from "../images/LN9.jpg";
+import LN10 from "../images/LN10.jpg";
+import LN11 from "../images/LN11.jpg";
+import LN12 from "../images/LN12.jpg";
+import LN13 from "../images/LN13.jpg";
+import LN14 from "../images/LN14.jpg";
+import LN15 from "../images/LN15.jpg";
+import LN16 from "../images/LN16.jpg";
 
 const Home=()=>{
 
