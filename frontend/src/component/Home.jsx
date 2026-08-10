@@ -35,6 +35,15 @@ import LN13 from "../images/LN13.jpg";
 import LN14 from "../images/LN14.jpg";
 import LN15 from "../images/LN15.jpg";
 import LN16 from "../images/LN16.jpg";
+import Bagasse from "../images/Bagasse.jpg";
+import AboutPart2Image1 from "../images/AboutPart2Image1.jpg";
+import AboutPart2Image2 from "../images/AboutPart2Image2.webp";
+import AboutPart2Image3 from "../images/AboutPart2Image3.webp";
+import HectorHansen from "../images/HectorHansen.jpg";
+import carolynHardy from "../images/carolynHardy.jpg";
+import AlanaBurnett from "../images/AlanaBurnett.jpg";
+import JoshuBenson from "../images/JoshuBenson.jpg";
+
 
 const Home=()=>{
 
@@ -577,7 +586,7 @@ const Home=()=>{
                             </div>
                         </div>
                         <div className="AboutImg1"> 
-                            <img src="src/images/Bagasse Product.jpg"/> 
+                            <img src={Bagasse} alt="Bagasse Product" /> 
                         </div>
                     </div>
                     
@@ -594,17 +603,17 @@ const Home=()=>{
                 <div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image1.jpg" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image1} alt="Core Feature Image1" /></div></span>
                         <span className="AboutUsPart2ContentName">Global Quality Assurance</span>
                     </div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image3.webp" /></div> </span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image3} alt="Core Feature Image3" /></div> </span>
                         <span className="AboutUsPart2ContentName">Wide Product Portfolio</span>
                     </div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image2.webp" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image2} alt="Core Feature Image2" /></div></span>
                         <span className="AboutUsPart2ContentName">Competitive Pricing Advantage</span>
                     </div>
 
@@ -614,17 +623,17 @@ const Home=()=>{
             <div >
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image2.webp" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image2} alt="Core Feature Image2" /></div></span>
                         <span className="AboutUsPart2ContentName">Eco-Friendly Commitment</span>
                     </div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image1.jpg" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image1} alt="Core Feature Image1" /></div></span>
                         <span className="AboutUsPart2ContentName">Custom Packaging Solutions</span>
                     </div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image3.webp" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image3} alt="Core Feature Image3" /></div></span>
                         <span className="AboutUsPart2ContentName">Dedicated Export Support</span>
                     </div>
 
@@ -633,17 +642,17 @@ const Home=()=>{
             <div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image3.webp" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image3} alt="Core Feature Image3" /></div></span>
                         <span className="AboutUsPart2ContentName">Trusted Export Partner</span>
                     </div>                    
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image2.webp" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image2} alt="Core Feature Image2" /></div></span>
                         <span className="AboutUsPart2ContentName">Efficient Global Logistics</span>
                     </div>
 
                     <div>
-                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src="/src/images/AboutPart2Image1.jpg" /></div></span>
+                        <span className="AboutUsPart2ContentImage"><div className="AboutUsPart2ImageUp"><img src={AboutPart2Image1} alt="Core Feature Image1" /></div></span>
                         <span className="AboutUsPart2ContentName">Long-Term Client Relationships</span>
                     </div>
 
@@ -689,7 +698,7 @@ const Home=()=>{
                             </div>
                             
                             <div className="AboutUsPart3workingImageDisplay">
-                                <div className="AboutUsPart3aimage"> <img src="/src/images/Hector Hansen.jpg" /> </div>
+                                <div className="AboutUsPart3aimage"> <img src={HectorHansen} alt="Testimonial Hecor Hansen Image" /> </div>
                                 <div className="AboutUsPart3aimageName"> <div> Hector Hansen </div></div>
                             </div>
                         </div>
@@ -714,7 +723,7 @@ const Home=()=>{
                             </div>
                             
                             <div className="AboutUsPart3workingImageDisplay">
-                                <div className="AboutUsPart3aimage"> <img src="/src/images/Carolyn Hardy.jpg" /> </div>
+                                <div className="AboutUsPart3aimage"> <img src={CarolynHardy} alt="Testimonial Carolyn Hardy Image" /> </div>
                                 <div className="AboutUsPart3aimageName"> <div> Carolyn Hardy </div></div>
                             </div>
                         </div>
@@ -734,7 +743,7 @@ const Home=()=>{
                             </div>
                             
                             <div className="AboutUsPart3workingImageDisplay">
-                                <div className="AboutUsPart3aimage"> <img src="/src/images/Joshua Benson.jpg" /> </div>
+                                <div className="AboutUsPart3aimage"> <img src={JoshuaBenson} alt="Testimonial Joshu Benson Image" /> </div>
                                 <div className="AboutUsPart3aimageName"> <div> Joshua Benson </div></div>
                             </div>
                         </div>
@@ -759,7 +768,7 @@ const Home=()=>{
                             </div>
                             
                             <div className="AboutUsPart3workingImageDisplay">
-                                <div className="AboutUsPart3aimage"> <img src="/src/images/Alana Burnett.jpg" /> </div>
+                                <div className="AboutUsPart3aimage"> <img src={AlanaBurnett} alt="Testimonial Alana Burnett Image" /> </div>
                                 <div className="AboutUsPart3aimageName"> <div> Alana Burnett </div></div>
                             </div>
                         </div>
@@ -789,64 +798,31 @@ const Home=()=>{
                     <div className="ProductImagesDisplay" >
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN1.jpg" />
+                                    <img src={LN1} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN2.jpg" />
+                                    <img src={LN2} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN3.jpg" />
+                                    <img src={LN3} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN4.jpg" />
+                                    <img src={LN4} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN5.jpg" />
-                                </div>
-                            </div>
-                    </div>
-
-
-                    <div className="ProductImagesDisplay">
-                            <div className="img1">
-                                <div> 
-                                    <img src="src/images/LN6.jpg" />
-                                </div>
-                            </div>
-
-                            <div className="img1">
-                                <div> 
-                                    <img src="src/images/LN7.jpg" />
-                                </div>
-                            </div>
-
-                            <div className="img1">
-                                <div> 
-                                    <img src="src/images/LN8.jpg" />
-                                </div>
-                            </div>
-
-                            <div className="img1">
-                                <div> 
-                                    <img src="src/images/LN9.jpg" />
-                                </div>
-                            </div>
-
-                            <div className="img1">
-                                <div> 
-                                    <img src="src/images/LN10.jpg" />
+                                    <img src={LN5} alt="Product" />
                                 </div>
                             </div>
                     </div>
@@ -855,31 +831,64 @@ const Home=()=>{
                     <div className="ProductImagesDisplay">
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN11.jpg" />
+                                    <img src={LN6} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN12.jpg" />
+                                    <img src={LN7} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN13.jpg" />
+                                    <img src={LN8} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN14.jpg" />
+                                    <img src={LN9} alt="Product" />
                                 </div>
                             </div>
 
                             <div className="img1">
                                 <div> 
-                                    <img src="src/images/LN15.jpg" />
+                                    <img src={LN10} alt="Product" />
+                                </div>
+                            </div>
+                    </div>
+
+
+                    <div className="ProductImagesDisplay">
+                            <div className="img1">
+                                <div> 
+                                    <img src={LN11} alt="Product" />
+                                </div>
+                            </div>
+
+                            <div className="img1">
+                                <div> 
+                                    <img src={LN12} alt="Product" />
+                                </div>
+                            </div>
+
+                            <div className="img1">
+                                <div> 
+                                    <img src={LN13} alt="Product" />
+                                </div>
+                            </div>
+
+                            <div className="img1">
+                                <div> 
+                                    <img src={LN14} alt="Product" />
+                                </div>
+                            </div>
+
+                            <div className="img1">
+                                <div> 
+                                    <img src={LN15} alt="Product" />
                                 </div>
                             </div>
                     </div>
@@ -889,7 +898,7 @@ const Home=()=>{
                         <div className="ProductImagesDisplay2">
                                 <div className="img2">
                                     <Link to="contact"> 
-                                        <img src="src/images/LN16.jpg" />
+                                        <img src={LN16} alt="Product" />
                                     </Link>
                                 </div>
                             

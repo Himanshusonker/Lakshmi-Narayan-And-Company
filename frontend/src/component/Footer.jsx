@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import { FaSquareFacebook } from "react-icons/fa6";
+import logo from "../images/logo.png";
+
 // import { FaInstagram } from "react-icons/fa";
 // import { FaTwitter } from "react-icons/fa";
 // import { FaLinkedinIn } from "react-icons/fa";
@@ -12,7 +14,7 @@ const Footer=()=>{
                 
                 <div className="FooterBottom1">
                     <div>
-                    <div className="Footerlogo"> <img src="/src/images/logo.png"/> </div>
+                    <div className="Footerlogo"> <img src={logo} alt="Footer Logo Image" /> </div>
                 </div>       
                     <div className="FooterPart1"> 
                         <p> At Lakshmi Narayan & Co, we take pride in being a trusted manufacturer <br/>
