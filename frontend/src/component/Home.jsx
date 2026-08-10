@@ -40,7 +40,7 @@ import AboutPart2Image1 from "../images/AboutPart2Image1.jpg";
 import AboutPart2Image2 from "../images/AboutPart2Image2.webp";
 import AboutPart2Image3 from "../images/AboutPart2Image3.webp";
 import HectorHansen from "../images/HectorHansen.jpg";
-import carolynHardy from "../images/carolynHardy.jpg";
+import CarolynHardy from "../images/CarolynHardy.jpg";
 import AlanaBurnett from "../images/AlanaBurnett.jpg";
 import JoshuBenson from "../images/JoshuBenson.jpg";
 
