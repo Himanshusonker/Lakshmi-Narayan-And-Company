@@ -42,7 +42,7 @@ import AboutPart2Image3 from "../images/AboutPart2Image3.webp";
 import HectorHansen from "../images/HectorHansen.jpg";
 import CarolynHardy from "../images/CarolynHardy.jpg";
 import AlanaBurnett from "../images/AlanaBurnett.jpg";
-import JoshuBenson from "../images/JoshuBenson.jpg";
+import JoshuaBenson from "../images/JoshuaBenson.jpg";
 
 
 const Home=()=>{
@@ -743,7 +743,7 @@ const Home=()=>{
                             </div>
                             
                             <div className="AboutUsPart3workingImageDisplay">
-                                <div className="AboutUsPart3aimage"> <img src={JoshuaBenson} alt="Testimonial Joshu Benson Image" /> </div>
+                                <div className="AboutUsPart3aimage"> <img src={JoshuaBenson} alt="Testimonial Joshua Benson Image" /> </div>
                                 <div className="AboutUsPart3aimageName"> <div> Joshua Benson </div></div>
                             </div>
                         </div>
